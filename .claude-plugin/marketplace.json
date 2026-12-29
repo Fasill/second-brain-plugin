@@ -1,0 +1,14 @@
+{
+  "name": "second-brain",
+  "description": "Second brain for Claude Code, Codex and ChatGPT: AI memory in your own Obsidian vault, synced with a private GitHub repository.",
+  "owner": {
+    "name": "second-brain contributors"
+  },
+  "plugins": [
+    {
+      "name": "second-brain",
+      "source": "./",
+      "description": "Second brain for Claude Code, Codex and ChatGPT: AI memory in your own Obsidian vault, synced with a private GitHub repository."
+    }
+  ]
+}

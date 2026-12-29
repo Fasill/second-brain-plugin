@@ -1,0 +1,6 @@
+{
+  "name": "second-brain",
+  "version": "0.2.0",
+  "description": "Second brain for Claude Code, Codex and ChatGPT: AI memory in your own Obsidian vault, synced with a private GitHub repository.",
+  "skills": "./skills/"
+}

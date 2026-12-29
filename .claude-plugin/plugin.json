@@ -1,0 +1,23 @@
+{
+  "name": "second-brain",
+  "version": "0.2.0",
+  "description": "Second brain for Claude Code, Codex and ChatGPT: AI memory in your own Obsidian vault, synced with a private GitHub repository.",
+  "homepage": "https://github.com/Fasill/second-brain-plugin",
+  "repository": "https://github.com/Fasill/second-brain-plugin",
+  "license": "MIT",
+  "keywords": [
+    "second-brain",
+    "obsidian",
+    "ai-memory",
+    "notes",
+    "knowledge-management",
+    "github-sync"
+  ],
+  "userConfig": {
+    "brain_folder": {
+      "type": "directory",
+      "title": "Second brain folder",
+      "description": "Optional. The folder that holds your second brain. Leave empty to find it automatically."
+    }
+  }
+}
